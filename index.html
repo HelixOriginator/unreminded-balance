@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unreminded Balance — Ethical Reciprocity Principle</title>
+  <meta name="description" content="Ethical Reciprocity Principle — Dharma as return without reminder versus morality as contracts with conditions." />
+  <style>
+    :root {
+      --bg: #0a0a0c;
+      --surface: #121216;
+      --border: #1e1e24;
+      --text: #e8e6e3;
+      --muted: #8a8780;
+      --accent: #c9a84c;
+      --accent-soft: rgba(201, 168, 76, 0.12);
+      --glow: rgba(201, 168, 76, 0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: -20%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 140%;
+      height: 70%;
+      background: radial-gradient(ellipse at center, var(--glow) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 3rem;
+      position: relative;
+      z-index: 1;
+      flex: 1;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 4.5rem;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.25rem;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: clamp(2.4rem, 6vw, 3.4rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+      background: linear-gradient(180deg, #f5f2eb 0%, #c9a84c 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto;
+      font-weight: 400;
+    }
+
+    .divider {
+      width: 48px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      margin: 3rem auto;
+    }
+
+    section {
+      margin-bottom: 3.5rem;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.1rem;
+    }
+
+    p {
+      color: var(--text);
+      margin-bottom: 1.1rem;
+      font-size: 1.05rem;
+    }
+
+    .core-statement {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 1.75rem;
+      margin: 2rem 0;
+      position: relative;
+    }
+
+    .core-statement::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: var(--accent);
+      border-radius: 3px 0 0 3px;
+    }
+
+    .core-statement p {
+      margin: 0;
+      font-size: 1.15rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    .principle {
+      display: grid;
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.4rem 1.5rem;
+      transition: border-color 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(201, 168, 76, 0.35);
+    }
+
+    .card h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+      letter-spacing: 0.02em;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--muted);
+    }
+
+    .closing {
+      text-align: center;
+      margin-top: 3.5rem;
+      padding-top: 2rem;
+    }
+
+    .closing p {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 480px;
+      margin: 0 auto 1.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.5rem 1.5rem 2.75rem;
+      border-top: 1px solid var(--border);
+      position: relative;
+      z-index: 1;
+    }
+
+    footer p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+    }
+
+    footer .name {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 3rem 1.25rem 2.5rem;
+      }
+      h1 {
+        font-size: 2.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">Ethical Reciprocity Principle</div>
+      <h1>Unreminded Balance</h1>
+      <p class="subtitle">
+        The quiet distinction between Dharma and morality —  
+        return without reminder versus contracts with conditions.
+      </p>
+    </header>
+
+    <div class="divider"></div>
+
+    <section>
+      <div class="core-statement">
+        <p>Morality is a contract with conditions.<br>Dharma is a return without reminder.</p>
+      </div>
+
+      <p>
+        When a debt is repaid before it is asked for, balance restores itself.  
+        No ledger remains open. No external rule is invoked.  
+        The inner sense of proportion is intact.
+      </p>
+      <p>
+        External systems of morality build scaffolds of permission, limit and renegotiation.  
+        Dharma, in its highest form, calibrates the self so precisely that those scaffolds  
+        become almost unnecessary.
+      </p>
+    </section>
+
+    <section>
+      <h2>Four Expressions</h2>
+      <div class="principle">
+        <div class="card">
+          <h3>Gender Ecology</h3>
+          <p>
+            Male and female proportion treated as living geometry rather than  
+            a resource to be allocated by rule. Excess is felt as dissonance  
+            before it is legislated against.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Bodily Dignity</h3>
+          <p>
+            The private remains <em>guhya</em> — deliberately kept outside  
+            the transactional field. It is not a clause that can be satisfied  
+            and then renegotiated.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Relational Continuity</h3>
+          <p>
+            A bond that returns balance without needing continuous  
+            renegotiation. Seven steps into a shared field of duty  
+            rather than an agreement that ends when one claim is exhausted.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Social Credit</h3>
+          <p>
+            A society that internalises Unreminded Balance requires fewer  
+            laws, fewer courts and fewer policing mechanisms for private life.  
+            Trust becomes the default currency.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="closing">
+      <p>
+        Wherever a system still needs constant reminders and conditions,  
+        it operates at the level of morality.  
+        Wherever balance restores itself without being asked,  
+        ethics has already done its work.
+      </p>
+    </section>
+  </div>
+
+  <footer>
+    <p>
+      Created by <span class="name">Kallol Chakrabarti</span>, Global Independent Researcher
+    </p>
+  </footer>
+</body>
+</html>
